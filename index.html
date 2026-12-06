@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10182d">
+  <meta name="description" content="A little universe, made by Dante, for Zuzu.">
+  <title>From Dante's Heart to You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+Garamond:ital,wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div id="stars" aria-hidden="true"></div>
+  <div class="progress-track"><div id="progress"></div></div>
+
+  <header class="topbar">
+    <a class="monogram" href="#home" aria-label="Back to beginning">D<span>✦</span>Z</a>
+    <div class="topbar-right">
+      <span class="topbar-note">A LITTLE SOMETHING FOR YOU</span>
+      <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" title="Toggle ambient sound">
+        <span class="sound-icon">♫</span><span id="soundLabel">Sound off</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="screen hero active" id="home" data-screen="0">
+      <div class="hero-orbit"><span></span><span></span><span></span></div>
+      <p class="eyebrow reveal">A NOTE FROM DANTE</p>
+      <h1 class="hero-title reveal delay-1">Zuzu, this is<br><em>not quite</em> what<br>you think...</h1>
+      <p class="hero-copy reveal delay-2">There are a few things I've been meaning to show you.<br>Some are sweet. Some are silly. One or two are in French.</p>
+      <button class="gold-button reveal delay-3" data-next="1">Well, go on then <span>↗</span></button>
+      <p class="tiny-note reveal delay-3">take your time · there's no rush</p>
+      <div class="hero-bottom">MADE WITH INTENTION <span>✦</span> FOR ZUZU</div>
+    </section>
+
+    <section class="screen chapter" id="universe" data-screen="1">
+      <div class="chapter-kicker">01 <i>—</i> THE PERSON BEHIND THE NAME</div>
+      <div class="chapter-layout">
+        <div class="chapter-main">
+          <p class="eyebrow">A LITTLE UNIVERSE CALLED</p>
+          <h2 class="display-title">Zuzu<span class="gold-dot">.</span></h2>
+          <p class="lead">Some people have a way of making life feel a little less ordinary. You happen to be one of them.</p>
+          <p>There's your smile, obviously. Your imagination, the way you come up with ideas and actually want to make things happen. The enthusiasm you have for experiencing life instead of just watching it pass by.</p>
+          <p>And I like that you seem genuinely yourself. Not a performance, not an act. Just you — expressive, thoughtful, funny, and very good at putting a feeling into words.</p>
+          <div class="pull-quote">“You have this lovely habit of making the world feel full of possibilities.”</div>
+          <p class="small-muted">And yes, I know that's a rather elegant thing to say. Don't let it go to your head.</p>
+        </div>
+        <aside class="side-note">
+          <div class="orbit-mark">✦</div>
+          <span class="side-label">A THING I'VE NOTICED</span>
+          <p>You don't seem to need a room full of people to tell you who you are.</p>
+          <button class="text-reveal" data-reveal="notice-one">There's more to that thought <span>＋</span></button>
+          <p class="reveal-content" id="notice-one">I admire that. There's something reassuring about someone who feels genuine without needing to prove it every five minutes.</p>
+        </aside>
+      </div>
+      <button class="next-link" data-next="2">I have noticed a few things <span>↓</span></button>
+    </section>
+
+    <section class="screen chapter" id="noticed" data-screen="2">
+      <div class="chapter-kicker">02 <i>—</i> LITTLE THINGS, BIG IMPRESSION</div>
+      <p class="eyebrow">THINGS I'VE NOTICED ABOUT YOU</p>
+      <h2 class="section-title">It's not just<br><em>the obvious things.</em></h2>
+      <p class="section-intro">A few things I appreciate. Tap the little stars — I left some thoughts tucked away.</p>
+      <div class="constellation">
+        <button class="star-card" data-star="star1"><span class="star-symbol">✦</span><b>Your authenticity</b><small>There's no guessing game with your personality.</small></button>
+        <button class="star-card" data-star="star2"><span class="star-symbol">✧</span><b>Your imagination</b><small>You think of things, dream things up, and want to bring them to life.</small></button>
+        <button class="star-card" data-star="star3"><span class="star-symbol">✦</span><b>Your words</b><small>You can be wonderfully expressive. I notice.</small></button>
+        <button class="star-card" data-star="star4"><span class="star-symbol">✧</span><b>Your loyalty</b><small>The way you reserve your affection means something.</small></button>
+      </div>
+      <div class="star-reveal" id="starReveal" aria-live="polite">Choose a star. I promise they're not difficult questions. x</div>
+      <div class="cheeky-note">P.S. You also smile a lot. I am not complaining about that development.</div>
+      <button class="next-link" data-next="3">Let's rewind a little <span>↓</span></button>
+    </section>
+
+    <section class="screen chapter" id="story" data-screen="3">
+      <div class="chapter-kicker">03 <i>—</i> HOW WE GOT HERE</div>
+      <p class="eyebrow">A FEW MOMENTS I'VE KEPT</p>
+      <h2 class="section-title">Our little<br><em>collection of moments.</em></h2>
+      <p class="section-intro">Not a grand history. Just a few things that have stayed with me.</p>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-point">01</span><div><h3>The introduction</h3><p>A mutual friend brought our paths together. I suppose I should thank them — although I hear there's still a certain three-gram debt floating around.</p></div></article>
+        <article class="timeline-item"><span class="timeline-point">02</span><div><h3>The conversations</h3><p>Some of our conversations went beyond the usual small talk — purpose, religion, life, and all those questions that make you forget what time it is.</p></div></article>
+        <article class="timeline-item"><span class="timeline-point">03</span><div><h3>Halloween</h3><p>Dancing with you at that Halloween party was genuinely fun. One of those moments that doesn't need a complicated explanation.</p></div></article>
+        <article class="timeline-item"><span class="timeline-point">04</span><div><h3>The little things</h3><p>Ace Club, the flirting, the affection, the chemistry — and you teaching me British slang like I'm enrolled in a course I never signed up for.</p></div></article>
+      </div>
+      <div class="inside-joke"><span class="eyebrow">AN IMPORTANT CULTURAL CONTRIBUTION</span><p>“Tight like a booty hole.”</p><small>I still don't know how this became part of our vocabulary. But here we are.</small></div>
+      <button class="next-link" data-next="4">Now, about the soundtrack... <span>↓</span></button>
+    </section>
+
+    <section class="screen chapter music-chapter" id="music" data-screen="4">
+      <div class="chapter-kicker">04 <i>—</i> A SONG THAT MADE ME THINK OF YOU</div>
+      <div class="vinyl" aria-hidden="true"><div class="vinyl-label">EGUN<br><small>REMA</small></div></div>
+      <p class="eyebrow">A LITTLE MUSICAL DETOUR</p>
+      <h2 class="section-title">Some songs<br><em>come with a person.</em></h2>
+      <p class="music-copy">There's a Rema song called <strong>EGUN</strong> that makes me think of you. Partly because of the name, partly because sometimes a song just gets attached to a person in your head.</p>
+      <p>So naturally, I couldn't make you a whole little universe and leave that detail out.</p>
+      <a class="outline-button" href="https://www.youtube.com/results?search_query=Rema+EGUN" target="_blank" rel="noopener">Listen to EGUN <span>↗</span></a>
+      <p class="tiny-note">Opens a listening option separately · your choice, always.</p>
+      <button class="next-link" data-next="5">Un peu de français? <span>↓</span></button>
+    </section>
+
+    <section class="screen chapter french-chapter" id="french" data-screen="5">
+      <div class="chapter-kicker">05 <i>—</i> A VERY UNOFFICIAL FRENCH LESSON</div>
+      <p class="eyebrow">UN PETIT DÉFI POUR TOI</p>
+      <h2 class="section-title">A little French,<br><em>just for Zuzu.</em></h2>
+      <p class="section-intro">I thought I'd give you something to translate. No pressure — Google Translate is allowed. I am a generous teacher.</p>
+      <div class="french-card">
+        <span class="card-stamp">LEÇON Nº 01</span>
+        <p class="french-line">« Il y a des personnes qui rendent les jours ordinaires un peu plus beaux. »</p>
+        <p class="translation-hint">What do you think it means?</p>
+        <button class="gold-button small-button" id="translationOne">Reveal translation <span>✦</span></button>
+        <p class="translation" id="translationText">“There are people who make ordinary days a little more beautiful.”</p>
+      </div>
+      <div class="french-card second-card">
+        <span class="card-stamp">LEÇON Nº 02</span>
+        <p class="french-line">« J'ai hâte de découvrir tous les beaux moments qui nous attendent. »</p>
+        <button class="text-reveal" data-reveal="translation-two">I wonder what this one says <span>＋</span></button>
+        <p class="reveal-content" id="translation-two">“I can't wait to discover all the beautiful moments waiting for us.” See? I'm teaching you useful things.</p>
+      </div>
+      <div class="french-card">
+        <span class="card-stamp">LEÇON Nº 03 · UN PEU DE MALICE</span>
+        <p class="french-line">« Tu me fais sourire, même quand tu n'es pas là. »</p>
+        <button class="text-reveal" data-reveal="translation-three">One last translation <span>＋</span></button>
+        <p class="reveal-content" id="translation-three">“You make me smile, even when you're not here.” And yes, I meant that one.</p>
+      </div>
+      <button class="next-link" data-next="6">Let's talk about what's still ahead <span>↓</span></button>
+    </section>
+
+    <section class="screen chapter future-chapter" id="future" data-screen="6">
+      <div class="chapter-kicker">06 <i>—</i> STILL TO COME</div>
+      <p class="eyebrow">A FEW IDEAS FOR THE UNWRITTEN CHAPTERS</p>
+      <h2 class="section-title">We haven't even<br><em>done half the things.</em></h2>
+      <p class="section-intro">We've had some lovely moments, but I have a feeling there's plenty more life we could get out of this.</p>
+      <div class="future-grid">
+        <div class="future-tile"><span>✦</span><h3>Little adventures</h3><p>Going places, moving around, finding something new to do.</p></div>
+        <div class="future-tile"><span>✧</span><h3>Lovely dates</h3><p>Beautiful lunches, pretty locations, and taking far too many pictures.</p></div>
+        <div class="future-tile"><span>✦</span><h3>Everyday magic</h3><p>Cooking together, music playing, laughing at something ridiculous.</p></div>
+        <div class="future-tile"><span>✧</span><h3>Big memories</h3><p>Travelling, discovering places, and collecting stories to look back on.</p></div>
+      </div>
+      <p class="future-footnote">No grand schedule. No pressure. Just things I'd genuinely enjoy experiencing with you.</p>
+      <button class="next-link" data-next="7">There's one more thing <span>↓</span></button>
+    </section>
+
+    <section class="screen ending" id="letter" data-screen="7">
+      <div class="night-fade"></div>
+      <div class="chapter-kicker">07 <i>—</i> FROM DANTE'S HEART</div>
+      <p class="eyebrow">THE LAST LITTLE ENVELOPE</p>
+      <h2 class="ending-heading">A few words,<br><em>just for you.</em></h2>
+      <button class="envelope-button" id="openLetter" aria-label="Open the letter">
+        <span class="envelope-flap"></span><span class="envelope-body">To Zuzu <b>✦</b></span><span class="envelope-seal">D</span>
+      </button>
+      <p class="envelope-hint">There's a letter inside. Go on.</p>
+      <article class="letter-paper" id="letterPaper">
+        <div class="letter-top">FOR ZUZU, WITH AFFECTION</div>
+        <p>Hey Zuzu,</p>
+        <p>I wanted to make you something a little different. Not because I think everything needs a grand gesture, but because I wanted you to have something that shows I've been paying attention.</p>
+        <p>I've genuinely enjoyed getting to know you. The conversations, the laughter, the flirting, the moments we've shared in person — all of it. I know we haven't had the chance to do as many things together as I'd like, and that's partly why I'm looking forward to what we haven't experienced yet.</p>
+        <p>Sometimes I wonder whether I make that clear enough. I can be better at showing it than explaining it, but I do think about how you're doing, the things you're working on, and whether life is being kind to you. I hope you keep making things, dreaming things up, and finding reasons to enjoy this big, strange life.</p>
+        <p>I also want you to know that I'm not in a rush to force a label onto anything. I like getting to know you, and I want to let things unfold naturally. But I am being intentional with my attention. I'm not out here pursuing other girls romantically; I'm choosing to give that side of my attention to you. I'm not asking you to make a promise or match that in some particular way. I just wanted to be honest about where I stand.</p>
+        <p>And Zuzu, I'm sorry I missed your Christmas pageant. I know you put effort into making it happen, and I wish I could have been there to support you. ❤️</p>
+        <p>There's still so much I'd like us to experience — the spontaneous plans, the lovely dates, the places, the music, the memories we haven't made yet. I'd like to be there for some of those chapters, if life allows it.</p>
+        <p class="letter-french">« Tu mérites des jours remplis de joie, de douceur et de belles surprises. »</p>
+        <p class="letter-translation">You deserve days filled with joy, gentleness and beautiful surprises.</p>
+        <p>So here's to the moments we've had, the ones still waiting for us, and to you being exactly who you are.</p>
+        <p class="signoff">With affection,<br><span>Dante</span></p>
+        <div class="letter-footer">MADE WITH A LITTLE COURAGE, A LOT OF THOUGHT, AND AFFECTION ✦</div>
+      </article>
+      <div class="finale" id="finale">
+        <p class="eyebrow">AND THAT'S THAT</p>
+        <h2>À toi, Zuzu.</h2>
+        <p>From Dante's heart to you.</p>
+        <button class="text-reveal restart" id="restart">Read it all again ↺</button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="chapter-nav" aria-label="Chapter navigation">
+    <button id="prev" type="button" aria-label="Previous chapter">←</button>
+    <span id="chapterCount">INTRODUCTION · 00 / 07</span>
+    <button id="next" type="button" aria-label="Next chapter">→</button>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
